@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600&display=swap');
+
+body {
+    margin: auto;
+    line-height: 1.6em;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+}
+
+h2 {
+    color: #0b2e75;
+    border-left: 6px solid #0b2e75;
+    /*border-bottom: 3px solid #0b2e75;*/
+    padding: 10px;
+    font-family: sans-serif;
+    font-style: Open Sans;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+h3 {
+    color: darkblue;
+    display: flex;
+    justify-content: space-between;
+    font-family: sans-serif;
+    font-style: Open Sans;
+}
+
+h3 span {
+    color: darkred;
+
+}
+
+h4 {
+    color: darkred;
+    ;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.fcontact {
+    color: gold;
+    font-size: 15px;
+    font-style: italic;
+}
+
+nav {
+    border-bottom: 2px solid darkblue;
+    padding: 2px 0;
+    background-color: #f0f0f0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+nav ul li {
+    display: flex;
+    text-decoration: none;
+    margin: 0 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li a {
+    color: darkblue;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.5s ease;
+}
+
+nav ul li a:hover {
+    color: darkred;
+}
+
+
+section {
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+#about {
+    margin-top: 50px;
+}
+
+#about p {
+    line-height: 2em;
+    max-width: 80%;
+    margin: auto;
+}
+
+#skills {
+
+    padding: 2px 15px;
+    color: darkblue;
+}
+
+.skill-bigcontainer {
+    display: flex;
+    flex-flow: row;
+    flex: 2;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 20px;
+
+
+
+}
+
+.skill-container {
+    background-color: #fafafa;
+    padding: 10px 20px;
+
+
+}
+
+.skill-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+
+}
+
+.experience-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+.volunteer-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+.education-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+.certificate-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+.interest-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+.lang-container ul li {
+    list-style-type: circle;
+    padding: 5px 0;
+    color: black;
+}
+
+#contact {
+    /*padding: 20px;*/
+    background-color: aliceblue;
+    justify-content: center;
+    ;
+    border-bottom-right-radius: 30px;
+    box-shadow: #0077cc 0px 0px 5px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: px;
+    overflow: auto;
+    padding: 10px 10px;
+    margin-bottom: 100px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid darkblue;
+    border-radius: 5px;
+    width: 95%;
+    color: black;
+    font-style: none;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+
+.contact-form input,
+.contact-form textarea::placeholder {
+    font-style: italic;
+    transition: opacity 0.5s ease;
+    color: rgb(153, 149, 149);
+}
+
+.contact-form input,
+.contact-form textarea:focus:placeholder {
+    font-style: none;
+    color: black;
+    opacity: 0.5
+}
+
+
+.contact-form button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: auto;
+    margin-top: 10px;
+    width: 80%;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: darkblue;
+}
+
+#contact-form button:active {
+    background-color: darkred;
+}
+
+
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .skill-bigcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-form {
+        width: 90%;
+    }
+
+header h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.fcontact{
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+}
